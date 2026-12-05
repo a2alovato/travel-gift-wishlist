@@ -1,7 +1,7 @@
 /* One shared catalogue for all three languages. Add experiences here. */
 window.TRAVEL_CATALOGUE=[
   {
-    "author": "",
+    "author": "Kaboompics",
     "license": "Pexels",
     "tone": "#dbe6cf",
     "it": [
@@ -16,8 +16,8 @@ window.TRAVEL_CATALOGUE=[
       "A Thai massage",
       "A moment of pure relaxation after a day of exploring."
     ],
-    "imageUrl": "https://images.pexels.com/photos/6186747/pexels-photo-6186747.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "sourceUrl": "https://www.pexels.com/photo/6186747/"
+    "imageUrl": "https://images.pexels.com/photos/6629566/pexels-photo-6629566.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/a-close-up-shot-of-a-masseues-massaging-a-person-s-back-6629566/"
   },
   {
     "author": "",
