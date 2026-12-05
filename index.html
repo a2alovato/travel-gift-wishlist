@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regalami un pezzetto della mia prossima avventura</title>
+<meta name="description" content="Una wishlist di esperienze per un viaggio nel Sud-est asiatico.">
+<style>
+:root{--ink:#293b31;--green:#415b44;--paper:#fbf5e9;--cream:#fffdf8;--rust:#a14d32;--line:#ded8c9}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}h1,h2,h3{font-family:Georgia,serif;line-height:1.13}button,input,textarea{font:inherit}button{cursor:pointer}a{color:var(--green)}:focus-visible{outline:3px solid #bc6e3c;outline-offset:3px}.hero{text-align:center;padding:56px 20px 36px;background:radial-gradient(ellipse at 85% 20%,#ead3ae 0,transparent 46%),#e4e9d8;border-bottom:1px solid var(--line)}.eyebrow{letter-spacing:.18em;font-size:.73rem;font-weight:700;text-transform:uppercase}.hero h1{font-size:clamp(2.4rem,7vw,4.5rem);max-width:900px;margin:15px auto}.hero p{max-width:600px;margin:15px auto}.hero a{display:inline-block;margin-top:12px}.wrap{max-width:1080px;padding:24px 18px 120px;margin:auto}.section{margin:36px 0}.section h2{font-size:2rem;margin-bottom:8px}.muted{color:#56665b}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}.gift{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--cream);display:flex;flex-direction:column}.art{height:115px;position:relative;display:grid;place-items:center;overflow:hidden;background:var(--tone);font-size:3.1rem}.art:before,.art:after{content:"";position:absolute;border-radius:50%;width:180px;height:180px;background:#ffffff45;bottom:-120px;left:-20px}.art:after{left:auto;right:-50px;bottom:-100px;width:210px;height:210px}.gift-body{padding:16px;flex:1;display:flex;flex-direction:column}.gift h3{margin:0;font-size:1.25rem}.gift p{margin:8px 0 16px;flex:1}.gift-bottom{display:flex;gap:8px;align-items:center;justify-content:space-between}.price{font-weight:750}.btn{border:1px solid var(--green);border-radius:10px;padding:10px 14px;background:var(--green);color:white;font-weight:650}.btn.alt{background:transparent;color:var(--green)}.btn:disabled{opacity:.5;cursor:default}.gift.selected{border:2px solid var(--green)}.panel{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:20px}.selection-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.selection-row label{flex:1}.selection-row input{width:85px}.selection-row button{border:0;background:transparent;color:var(--rust);font-size:1.4rem;padding:4px 8px}input,textarea{border:1px solid #aeb8a9;border-radius:8px;padding:10px;background:white;color:var(--ink);max-width:100%}.field{display:grid;gap:5px;margin:14px 0}.field textarea{min-height:90px;resize:vertical}.total{font-weight:750;font-size:1.25rem;margin:16px 0}.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}.links a{display:block;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:13px;text-decoration:none}.links a:hover{text-decoration:underline}.links small{display:block;color:#56665b}.bar{position:fixed;bottom:0;left:0;right:0;background:var(--cream);border-top:1px solid var(--line);padding:12px 18px max(12px,env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 -4px 20px #293b3110;z-index:5}.bar a{text-decoration:none}.note{font-size:.87rem}.error{color:#963d29}.hidden{display:none}@media(min-width:700px){.bar{padding-inline:max(24px,calc((100vw - 1044px)/2))}}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="eyebrow">Wishlist di Natale · Sud-est asiatico</div><h1>Regalami un pezzetto della mia prossima avventura</h1><p>Quest'anno, invece di altre cose da mettere in valigia, mi piacerebbe ricevere qualcosa da vivere! Vietnam, Cambogia e magari Laos e Thailandia: scegli un ricordo da regalarmi. Quando lo vivrò, ti manderò una foto dall'altra parte del mondo. ❤️</p><a href="#catalogo">Scopri le esperienze ↓</a></header>
+<main class="wrap">
+<section class="section" id="catalogo"><div class="eyebrow">01 / Il viaggio</div><h2>Scegli un'esperienza</h2><p class="muted">Gli importi sono indicativi e modificabili. Non serve prenotare adesso.</p><div id="gifts" class="grid"></div></section>
+<section class="section" id="regalo"><div class="eyebrow">02 / Il tuo regalo</div><h2>Crea il tuo buono regalo</h2><div class="panel"><div id="selection"></div><div class="total" id="total" aria-live="polite">Totale: 0 €</div><label class="field">Da parte di<input id="sender" maxlength="70" autocomplete="given-name" placeholder="Il tuo nome (facoltativo)"></label><label class="field">Una dedica speciale<textarea id="message" maxlength="240" placeholder="Buon viaggio! (facoltativo)"></textarea></label><p class="note muted">Scarica il PDF, stampalo o invialo via WhatsApp. Il buono è simbolico: non effettua pagamenti, prenotazioni o invii automatici. Potrai regalarmi il contributo separatamente.</p><button class="btn" id="download" disabled>Scarica il buono PDF ↓</button><p class="error" id="error" role="alert"></p></div></section>
+<section class="section"><div class="eyebrow">03 / Alternativa</div><h2>Preferisci un buono digitale?</h2><p>Puoi acquistare direttamente una carta regalo da queste piattaforme. Prima di acquistare, controlla valuta, scadenza e utilizzo per chi risiede in Spagna.</p><div id="links" class="links"></div></section>
+<footer class="muted">Grazie per aver scelto di viaggiare un po' con me! ❤️</footer>
+</main>
+<div class="bar"><div><strong id="count">0 esperienze</strong><br><span id="barTotal" class="muted">0 €</span></div><a class="btn" href="#regalo">Il tuo buono →</a></div>
+<script>
+"use strict";
+// Edit this catalogue to change the experience names, descriptions and suggested amounts.
+const gifts=[
+["🌿","Un massaggio thailandese","Un momento di puro relax dopo una giornata di esplorazione.",15,"#dbe6cf"],
+["🪷","Un trattamento spa in Vietnam","Una piccola pausa per ricaricare le energie.",25,"#ead5cc"],
+["📶","Internet per un mese","Per condividere foto e restare in contatto.",20,"#dce4ed"],
+["🍜","Una lezione di cucina vietnamita","Imparare a preparare i sapori del posto.",30,"#efd6b0"],
+["🥢","Una cena speciale","Una serata alla scoperta della cucina locale.",25,"#e8d7b8"],
+["🌾","Una notte tra le risaie","Svegliarsi immersa nella natura.",35,"#d2dec2"],
+["🚂","Un treno notturno in Vietnam","Addormentarsi in una città e svegliarsi in un'altra.",30,"#d6e0e6"],
+["🏝️","Un bungalow in Cambogia","Una notte su un'isola, a due passi dal mare.",35,"#d6e8df"],
+["🏊","Una giornata in piscina","Un giorno senza programmi, solo relax.",30,"#cfe4e4"],
+["⛵","Un'escursione nella baia di Ha Long","Un giorno tra acqua, isole e montagne.",40,"#d5e0d7"],
+["🏛️","I templi di Angkor","Una giornata alla scoperta della storia della Cambogia.",40,"#e8d6b7"],
+["🧭","Un contributo all'assicurazione","Un pezzetto di tranquillità per tutta l'avventura.",35,"#e4ddcb"]
+];
+const links=[
+["Trip.com","Voli e alloggi","https://uk.trip.com/giftcard"],
+["Airbnb","Alloggi speciali","https://www.airbnb.it/giftcards"],
+["Ulysse","Un contributo ai voli","https://ulysse.com/it/gift"],
+["Civitatis","Escursioni e visite guidate","https://www.civitatis.com/es/regalar/"],
+["Gifting Owl","Esperienze da scegliere","https://giftingowl.com/gift-vouchers/"],
+["LoungePair","Relax in aeroporto","https://www.loungepair.com/gift-cards/"],
+["MonoEsim","Internet in viaggio","https://www.monoesim.app/en/gift"]
+];
+const selected=new Map(), $=id=>document.getElementById(id);
+const money=n=>new Intl.NumberFormat("it-IT",{style:"currency",currency:"EUR",maximumFractionDigits:2}).format(n);
+const sum=()=>Array.from(selected.values()).reduce((a,b)=>a+b,0);
+function el(tag,cls,txt){const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x;}
+function totals(){ $("count").textContent=selected.size+(selected.size===1?" esperienza":" esperienze");$("total").textContent="Totale: "+money(sum());$("barTotal").textContent=money(sum());$("download").disabled=!selected.size||Array.from(selected.values()).some(n=>!Number.isFinite(n)||n<=0||n>10000); }
+function render(){ $("gifts").replaceChildren();gifts.forEach((g,i)=>{const card=el("article","gift"+(selected.has(i)?" selected":""));const art=el("div","art",g[0]);art.style.setProperty("--tone",g[4]);art.setAttribute("aria-hidden","true");const body=el("div","gift-body");body.append(el("h3","",g[1]),el("p","muted",g[2]));const bottom=el("div","gift-bottom"),b=el("button","btn"+(selected.has(i)?" alt":""),selected.has(i)?"✓ Scelto":"Scegli +");b.type="button";b.setAttribute("aria-pressed",String(selected.has(i)));b.onclick=()=>{selected.has(i)?selected.delete(i):selected.set(i,g[3]);render();};bottom.append(el("span","price",money(g[3])),b);body.append(bottom);card.append(art,body);$("gifts").append(card);});
+$("selection").replaceChildren();if(!selected.size)$("selection").append(el("p","muted","Scegli una o più esperienze dal catalogo."));
+selected.forEach((n,i)=>{const row=el("div","selection-row");const label=el("label","",gifts[i][1]);label.htmlFor="amount-"+i;const input=el("input");input.id=label.htmlFor;input.type="number";input.min="1";input.max="10000";input.step=".01";input.inputMode="decimal";input.value=n;input.setAttribute("aria-label","Importo in euro per "+gifts[i][1]);input.oninput=()=>{selected.set(i,input.valueAsNumber);totals();};const remove=el("button","","×");remove.setAttribute("aria-label","Rimuovi "+gifts[i][1]);remove.onclick=()=>{selected.delete(i);render();};row.append(label,input,el("span","","€"),remove);$("selection").append(row);});totals();}
+links.forEach(l=>{const a=el("a");a.href=l[2];a.target="_blank";a.rel="noopener noreferrer";a.append(el("strong","",l[0]),el("small","",l[1]));$("links").append(a);});
+render();
+// Self-contained PDF 1.4 generator with standard fonts and WinAnsi encoding.
+// ASCII octal escapes keep the PDF byte offsets independent of Unicode.
+const cp={"€":128,"’":146,"‘":145,"“":147,"”":148,"–":150,"—":151,"…":133,"Œ":140,"œ":156};
+function pdfString(s){return Array.from(String(s).normalize("NFC")).map(c=>{let n=cp[c]??c.codePointAt(0);if(n>255)n=63;if(n<32)n=32;if(n>126||n===40||n===41||n===92)return "\\"+n.toString(8).padStart(3,"0");return String.fromCharCode(n);}).join("");}
+function wrap(s,max){const out=[];String(s).split(/\r?\n/).forEach(p=>{let line="";for(let w of p.split(/\s+/)){while(w.length>max){if(line){out.push(line);line="";}out.push(w.slice(0,max));w=w.slice(max);}if(!w)continue;if(line&&line.length+w.length+1>max){out.push(line);line=w;}else line+=(line?" ":"")+w;}out.push(line);});return out;}
+function makePdf(){let ops="0.98 0.96 0.91 rg 0 0 595 842 re f\n0.25 0.36 0.27 RG 1.5 w 24 24 547 794 re S\n";function text(x,y,size,s,font="F1",color="0.16 0.23 0.19"){ops+=color+" rg BT /"+font+" "+size+" Tf 1 0 0 1 "+x+" "+y+" Tm ("+pdfString(s)+") Tj ET\n";}
+text(48,778,11,"WISHLIST DI NATALE  /  SUD-EST ASIATICO","F2","0.55 0.29 0.19");text(48,728,29,"Un pezzetto della mia","F3");text(48,692,29,"prossima avventura","F3");text(48,657,14,"Un regalo da vivere, un ricordo da portare con me.");ops+="0.73 0.69 0.60 RG 48 635 m 547 635 l S\n";let y=606;
+for(const [i,n] of selected){text(48,y,13,gifts[i][1]);text(458,y,12,money(n),"F2");y-=25;}
+y-=13;text(48,y,17,"Totale del regalo: "+money(sum()),"F2");y-=29;const sender=$("sender").value.trim();const msg=$("message").value.trim();if(sender){for(const line of wrap("Da parte di: "+sender,61)){text(48,y,13,line,"F2");y-=17;}}if(msg){y-=5;for(const line of wrap(msg,68).slice(0,8)){text(48,y,12,line);y-=16;}}
+text(48,70,10,"Buono simbolico: non costituisce un pagamento o una prenotazione.");text(48,51,10,"Grazie per aver scelto di viaggiare un po' con me!","F2");
+const objects=["<< /Type /Catalog /Pages 2 0 R >>","<< /Type /Pages /Kids [3 0 R] /Count 1 >>","<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>","<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>","<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>","<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>","<< /Length "+ops.length+" >>\nstream\n"+ops+"endstream"];let pdf="%PDF-1.4\n",offsets=[0];objects.forEach((o,i)=>{offsets.push(pdf.length);pdf+=(i+1)+" 0 obj\n"+o+"\nendobj\n";});let start=pdf.length;pdf+="xref\n0 "+offsets.length+"\n0000000000 65535 f \n"+offsets.slice(1).map(n=>String(n).padStart(10,"0")+" 00000 n \n").join("")+"trailer\n<< /Size "+offsets.length+" /Root 1 0 R >>\nstartxref\n"+start+"\n%%EOF\n";return new Blob([pdf],{type:"application/pdf"});}
+$("download").onclick=()=>{if($("download").disabled)return;try{const url=URL.createObjectURL(makePdf());const a=el("a");a.href=url;a.download="Buono-regalo-avventura.pdf";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);$("error").textContent="";}catch(e){$("error").textContent="Non è stato possibile creare il PDF. Riprova.";}};
+</script>
+</body></html>
