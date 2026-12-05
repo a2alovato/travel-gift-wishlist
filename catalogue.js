@@ -1,9 +1,8 @@
 /* One shared catalogue for all three languages. Add experiences here. */
 window.TRAVEL_CATALOGUE=[
   {
-    "file": "Traditional Thai massage.jpg",
-    "author": "Garonzi Stefania",
-    "license": "CC BY-SA 4.0",
+    "author": "",
+    "license": "Pexels",
     "tone": "#dbe6cf",
     "it": [
       "Un massaggio thailandese",
@@ -16,12 +15,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "A Thai massage",
       "A moment of pure relaxation after a day of exploring."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/6186747/pexels-photo-6186747.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/6186747/"
   },
   {
-    "file": "Nirvana.jpg",
-    "author": "Quang Tung",
-    "license": "Wikimedia Commons",
+    "author": "",
+    "license": "Pexels",
     "tone": "#ead5cc",
     "it": [
       "Un trattamento spa in Vietnam",
@@ -34,12 +34,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "A spa treatment in Vietnam",
       "A little break to recharge my batteries."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/6663575/pexels-photo-6663575.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/6663575/"
   },
   {
-    "file": "Smartphone with navigation map app.jpg",
-    "author": "Santeri Viinamäki",
-    "license": "CC BY-SA 4.0",
+    "author": "",
+    "license": "Pexels",
     "tone": "#dce4ed",
     "it": [
       "Internet per un mese",
@@ -52,12 +53,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "A month of mobile internet",
       "To share photos and stay in touch."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/26559666/pexels-photo-26559666.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/26559666/"
   },
   {
-    "file": "Cooking class, Hoi An (46366000622).jpg",
-    "author": "isapisa",
-    "license": "CC BY-SA 2.0",
+    "author": "",
+    "license": "Pexels",
     "tone": "#efd6b0",
     "it": [
       "Una lezione di cucina vietnamita",
@@ -70,12 +72,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "A Vietnamese cooking class",
       "Learning to prepare delicious local dishes."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/6905300/pexels-photo-6905300.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/6905300/"
   },
   {
-    "file": "Vietnamese food.jpg",
-    "author": "Yuriy kosygin",
-    "license": "CC BY-SA 4.0",
+    "author": "",
+    "license": "Pexels",
     "tone": "#e8d7b8",
     "it": [
       "Una cena speciale",
@@ -88,12 +91,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "A special dinner",
       "An evening discovering local flavours."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/36453175/pexels-photo-36453175.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/36453175/"
   },
   {
-    "file": "Vietnamese rice fields.jpg",
-    "author": "Martaapue",
-    "license": "CC0",
+    "author": "",
+    "license": "Pexels",
     "tone": "#d2dec2",
     "it": [
       "Una notte tra le risaie",
@@ -106,12 +110,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "A night among the rice fields",
       "Waking up surrounded by nature."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/2131956/pexels-photo-2131956.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/2131956/"
   },
   {
-    "file": "HN-Sapa 4bunk cabin.jpg",
     "author": "",
-    "license": "Wikimedia Commons",
+    "license": "Pexels",
     "tone": "#d6e0e6",
     "it": [
       "Un treno notturno in Vietnam",
@@ -124,12 +129,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "An overnight train in Vietnam",
       "Falling asleep in one city and waking up in another."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/30589078/pexels-photo-30589078.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/30589078/"
   },
   {
-    "file": "Koh Rong Sanloem beach tree house.jpg",
-    "author": "Wikirictor",
-    "license": "CC BY-SA 3.0",
+    "author": "",
+    "license": "Pexels",
     "tone": "#d6e8df",
     "it": [
       "Un bungalow in Cambogia",
@@ -142,12 +148,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "A bungalow in Cambodia",
       "A night on an island, just steps from the sea."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/12001673/pexels-photo-12001673.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/12001673/"
   },
   {
-    "file": "Tara Angkor Hotel - Swimming Pool (5917947563).jpg",
-    "author": "Tara Angkor Hotel",
-    "license": "Wikimedia Commons",
+    "author": "",
+    "license": "Pexels",
     "tone": "#cfe4e4",
     "it": [
       "Una giornata in piscina",
@@ -160,12 +167,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "A day by the pool",
       "A day with no plans, just relaxation."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/10563314/pexels-photo-10563314.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/10563314/"
   },
   {
-    "file": "Ha Long Bay, Vietnam, Boats.jpg",
-    "author": "Vyacheslav Argenberg / vascoplanet.com",
-    "license": "CC BY 4.0",
+    "author": "",
+    "license": "Pexels",
     "tone": "#d5e0d7",
     "it": [
       "Un'escursione nella baia di Ha Long",
@@ -178,12 +186,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "A trip around Ha Long Bay",
       "A day among water, islands and mountains."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/38116423/pexels-photo-38116423.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/38116423/"
   },
   {
-    "file": "Angkor Wat in Cambodia.jpg",
     "author": "",
-    "license": "CC0",
+    "license": "Pexels",
     "tone": "#e8d6b7",
     "it": [
       "I templi di Angkor",
@@ -196,12 +205,13 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "The temples of Angkor",
       "A day discovering Cambodia's history."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/15890569/pexels-photo-15890569.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/15890569/"
   },
   {
-    "file": "Passports from around the world.jpg",
-    "author": "Bobbyshabangu",
-    "license": "CC0",
+    "author": "",
+    "license": "Pexels",
     "tone": "#e4ddcb",
     "it": [
       "Un contributo all'assicurazione",
@@ -214,7 +224,9 @@ window.TRAVEL_CATALOGUE=[
     "en": [
       "A contribution to travel insurance",
       "A little peace of mind for the whole adventure."
-    ]
+    ],
+    "imageUrl": "https://images.pexels.com/photos/13987298/pexels-photo-13987298.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/13987298/"
   }
 ];
 window.TRAVEL_LINKS=[
