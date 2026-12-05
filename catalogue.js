@@ -208,25 +208,6 @@ window.TRAVEL_CATALOGUE=[
     ],
     "imageUrl": "https://images.pexels.com/photos/15890569/pexels-photo-15890569.jpeg?auto=compress&cs=tinysrgb&w=800",
     "sourceUrl": "https://www.pexels.com/photo/15890569/"
-  },
-  {
-    "author": "",
-    "license": "Pexels",
-    "tone": "#e4ddcb",
-    "it": [
-      "Un contributo all'assicurazione",
-      "Un pezzetto di tranquillità per tutta l'avventura."
-    ],
-    "es": [
-      "Una aportación al seguro de viaje",
-      "Un poquito de tranquilidad para toda la aventura."
-    ],
-    "en": [
-      "A contribution to travel insurance",
-      "A little peace of mind for the whole adventure."
-    ],
-    "imageUrl": "https://images.pexels.com/photos/13987298/pexels-photo-13987298.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "sourceUrl": "https://www.pexels.com/photo/13987298/"
   }
 ];
 window.TRAVEL_LINKS=[
@@ -245,13 +226,6 @@ window.TRAVEL_LINKS=[
     "en": "Special places to stay"
   },
   {
-    "name": "Ulysse",
-    "url": "https://ulysse.com/en/gift",
-    "it": "Un contributo ai voli",
-    "es": "Una aportación a mis vuelos",
-    "en": "A contribution to my flights"
-  },
-  {
     "name": "Civitatis",
     "url": "https://www.civitatis.com/en/gift/",
     "it": "Escursioni e visite guidate",
@@ -259,24 +233,10 @@ window.TRAVEL_LINKS=[
     "en": "Tours and guided visits"
   },
   {
-    "name": "Gifting Owl",
-    "url": "https://giftingowl.com/gift-vouchers/",
-    "it": "Esperienze da scegliere",
-    "es": "Experiencias a elegir",
-    "en": "Experiences to choose from"
-  },
-  {
     "name": "LoungePair",
     "url": "https://www.loungepair.com/gift-cards/",
     "it": "Relax in aeroporto",
     "es": "Relax en el aeropuerto",
     "en": "Airport relaxation"
-  },
-  {
-    "name": "MonoEsim",
-    "url": "https://www.monoesim.app/en/gift",
-    "it": "Internet in viaggio",
-    "es": "Internet durante el viaje",
-    "en": "Internet while travelling"
   }
 ];
