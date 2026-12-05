@@ -155,25 +155,6 @@ window.TRAVEL_CATALOGUE=[
   {
     "author": "",
     "license": "Pexels",
-    "tone": "#cfe4e4",
-    "it": [
-      "Una giornata in piscina",
-      "Un giorno senza programmi, solo relax."
-    ],
-    "es": [
-      "Un día de piscina",
-      "Un día sin planes, solo relax."
-    ],
-    "en": [
-      "A day by the pool",
-      "A day with no plans, just relaxation."
-    ],
-    "imageUrl": "https://images.pexels.com/photos/10563314/pexels-photo-10563314.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "sourceUrl": "https://www.pexels.com/photo/10563314/"
-  },
-  {
-    "author": "",
-    "license": "Pexels",
     "tone": "#d5e0d7",
     "it": [
       "Un'escursione nella baia di Ha Long",
@@ -245,6 +226,82 @@ window.TRAVEL_CATALOGUE=[
     "imageUrl": "https://images.pexels.com/photos/3041867/pexels-photo-3041867.jpeg?auto=compress&cs=tinysrgb&w=800",
     "sourceUrl": "https://www.pexels.com/photo/underwater-photography-of-person-3041867/",
     "author": "John Cahil Rom",
+    "license": "Pexels"
+  },
+  {
+    "tone": "#e8d6b7",
+    "it": [
+      "Un tour di street food ad Hanoi",
+      "Perdersi tra i vicoli del quartiere antico, assaggiando pho, banh mi e caffè all’uovo."
+    ],
+    "es": [
+      "Un tour de street food en Hanói",
+      "Perderme por las calles del casco antiguo, probando pho, banh mi y café con huevo."
+    ],
+    "en": [
+      "A street food tour in Hanoi",
+      "Wandering through the Old Quarter, tasting pho, banh mi and egg coffee."
+    ],
+    "imageUrl": "https://images.pexels.com/photos/33556306/pexels-photo-33556306.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/bustling-street-scene-of-hanoi-vietnam-33556306/",
+    "author": "Kirandeep Singh Walia",
+    "license": "Pexels"
+  },
+  {
+    "tone": "#ead5cc",
+    "it": [
+      "Il Palazzo Reale di Phnom Penh",
+      "Una visita tra i tetti dorati, i giardini e la Pagoda d’Argento."
+    ],
+    "es": [
+      "El Palacio Real de Phnom Penh",
+      "Una visita entre tejados dorados, jardines y la Pagoda de Plata."
+    ],
+    "en": [
+      "The Royal Palace in Phnom Penh",
+      "Exploring golden rooftops, gardens and the Silver Pagoda."
+    ],
+    "imageUrl": "https://images.pexels.com/photos/30965073/pexels-photo-30965073.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/royal-palace-in-phnom-penh-with-ornate-architecture-30965073/",
+    "author": "So Phors",
+    "license": "Pexels"
+  },
+  {
+    "tone": "#efd6b0",
+    "it": [
+      "Lo stupa dorato di Vientiane",
+      "Visitare Pha That Luang, il simbolo del Laos."
+    ],
+    "es": [
+      "La estupa dorada de Vientián",
+      "Visitar Pha That Luang, el símbolo de Laos."
+    ],
+    "en": [
+      "The golden stupa of Vientiane",
+      "Visiting Pha That Luang, the symbol of Laos."
+    ],
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pha_That_Luang.jpg?width=800",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pha_That_Luang.jpg",
+    "author": "Ondřej Žváček",
+    "license": "CC BY 2.5 · cropped for display"
+  },
+  {
+    "tone": "#d6e0e6",
+    "it": [
+      "Un giro in barca a Bangkok e il Wat Arun",
+      "Attraversare il Chao Phraya e scoprire il Tempio dell’Alba."
+    ],
+    "es": [
+      "Un paseo en barco por Bangkok y el Wat Arun",
+      "Cruzar el Chao Phraya y descubrir el Templo del Amanecer."
+    ],
+    "en": [
+      "A boat ride in Bangkok and Wat Arun",
+      "Crossing the Chao Phraya River to explore the Temple of Dawn."
+    ],
+    "imageUrl": "https://images.pexels.com/photos/7060081/pexels-photo-7060081.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/wat-arun-buddhist-temple-in-bangkok-thailand-7060081/",
+    "author": "Елена",
     "license": "Pexels"
   }
 ];
