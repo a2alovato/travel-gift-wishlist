@@ -208,6 +208,44 @@ window.TRAVEL_CATALOGUE=[
     ],
     "imageUrl": "https://images.pexels.com/photos/15890569/pexels-photo-15890569.jpeg?auto=compress&cs=tinysrgb&w=800",
     "sourceUrl": "https://www.pexels.com/photo/15890569/"
+  },
+  {
+    "tone": "#d2dec2",
+    "it": [
+      "Un giro in barca a Ninh Binh",
+      "Un’esperienza tra fiumi, risaie e montagne carsiche in uno dei paesaggi più belli del Vietnam."
+    ],
+    "es": [
+      "Un paseo en barca por Ninh Binh",
+      "Un paseo entre ríos, arrozales y montañas kársticas en uno de los paisajes más bonitos de Vietnam."
+    ],
+    "en": [
+      "A boat ride in Ninh Binh",
+      "A trip through rivers, rice fields and limestone mountains in one of Vietnam’s most beautiful landscapes."
+    ],
+    "imageUrl": "https://images.pexels.com/photos/37273056/pexels-photo-37273056.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/scenic-boat-tour-in-ninh-binh-vietnam-37273056/",
+    "author": "Vishal Chokkala",
+    "license": "Pexels"
+  },
+  {
+    "tone": "#cfe4e4",
+    "it": [
+      "Un’avventura di snorkeling",
+      "Una giornata in acque cristalline tra pesci tropicali, coralli e piccole isole."
+    ],
+    "es": [
+      "Una aventura de snorkel",
+      "Un día en aguas cristalinas descubriendo peces tropicales, corales y pequeñas islas."
+    ],
+    "en": [
+      "A snorkelling adventure",
+      "A day in crystal-clear waters discovering tropical fish, coral reefs and little islands."
+    ],
+    "imageUrl": "https://images.pexels.com/photos/3041867/pexels-photo-3041867.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "sourceUrl": "https://www.pexels.com/photo/underwater-photography-of-person-3041867/",
+    "author": "John Cahil Rom",
+    "license": "Pexels"
   }
 ];
 window.TRAVEL_LINKS=[
