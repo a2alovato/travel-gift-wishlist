@@ -84,7 +84,7 @@ async function create(items,language,sender="",message=""){
  // Four per card; a separate final card for long dedications if necessary.
  const chunks=[];for(let i=0;i<items.length;i+=4)chunks.push(items.slice(i,i+4));
  if((message.length>150||message.split(/\n/).length>4)&&chunks.at(-1).length>2){const tail=chunks.at(-1).splice(2);chunks.push(tail);}
- const safeMessage=message.replace(/\n{2,}/g,"\n").split("\n").filter(s=>s.trim()).join("\n");
+ const paragraphs=message.replace(/\r/g,"").split("\n").map(s=>s.trim()).filter(Boolean);const safeMessage=paragraphs.length<=3?paragraphs.join("\n"):[...paragraphs.slice(0,2),paragraphs.slice(2).join(" ")].join("\n");
  function draw(p){return pdfFromCanvases(chunks.map((chunk,i)=>paintPage(chunk,items,p,language,sender,safeMessage,i,chunks.length)));}
  try{return draw(photos);}catch(e){return draw([]);}
 }
