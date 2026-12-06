@@ -18,6 +18,7 @@
 </main>
 <div class="bar"><div><strong id="count">0 esperienze</strong></div><a class="btn" href="#regalo">Il tuo buono →</a></div>
 <script src="catalogue.js"></script>
+<script src="voucher.js"></script>
 <script>
 "use strict";
 const language=document.documentElement.lang;
@@ -31,17 +32,9 @@ $("selection").replaceChildren();if(!selected.size)$("selection").append(el("p",
 selected.forEach(i=>{const row=el("div","selection-row");const label=el("span","selection-name",gifts[i][1]);const remove=el("button","","×");remove.setAttribute("aria-label","Rimuovi "+gifts[i][1]);remove.onclick=()=>{selected.delete(i);render();};row.append(label,remove);$("selection").append(row);});totals();}
 links.forEach(l=>{const a=el("a");a.href=l[2];a.target="_blank";a.rel="noopener noreferrer";a.append(el("strong","",l[0]),el("small","",l[1]));$("links").append(a);});
 render();
-// Self-contained PDF 1.4 generator with standard fonts and WinAnsi encoding.
-// ASCII octal escapes keep the PDF byte offsets independent of Unicode.
-const cp={"€":128,"’":146,"‘":145,"“":147,"”":148,"–":150,"—":151,"…":133,"Œ":140,"œ":156};
-function pdfString(s){return Array.from(String(s).normalize("NFC")).map(c=>{let n=cp[c]??c.codePointAt(0);if(n>255)n=63;if(n<32)n=32;if(n>126||n===40||n===41||n===92)return "\\"+n.toString(8).padStart(3,"0");return String.fromCharCode(n);}).join("");}
-function wrap(s,max){const out=[];String(s).split(/\r?\n/).forEach(p=>{let line="";for(let w of p.split(/\s+/)){while(w.length>max){if(line){out.push(line);line="";}out.push(w.slice(0,max));w=w.slice(max);}if(!w)continue;if(line&&line.length+w.length+1>max){out.push(line);line=w;}else line+=(line?" ":"")+w;}out.push(line);});return out;}
-function makePdf(){let ops="0.98 0.96 0.91 rg 0 0 595 842 re f\n0.25 0.36 0.27 RG 1.5 w 24 24 547 794 re S\n";function text(x,y,size,s,font="F1",color="0.16 0.23 0.19"){ops+=color+" rg BT /"+font+" "+size+" Tf 1 0 0 1 "+x+" "+y+" Tm ("+pdfString(s)+") Tj ET\n";}
-text(48,778,11,"WISHLIST DI NATALE  /  SUD-EST ASIATICO","F2","0.55 0.29 0.19");text(48,728,29,"Un pezzetto della mia","F3");text(48,692,29,"prossima avventura","F3");text(48,657,14,"Un regalo da vivere, un ricordo da portare con me.");ops+="0.73 0.69 0.60 RG 48 635 m 547 635 l S\n";let y=606;
-for(const i of selected){text(48,y,13,"- "+gifts[i][1]);y-=23;}
-y-=18;const sender=$("sender").value.trim();const msg=$("message").value.trim();if(sender){for(const line of wrap("Da parte di: "+sender,61)){text(48,y,13,line,"F2");y-=17;}}if(msg){y-=5;for(const line of wrap(msg,68).slice(0,8)){text(48,y,12,line);y-=16;}}
-text(48,70,10,"Buono simbolico: non costituisce un pagamento o una prenotazione.");text(48,51,10,"Grazie per aver scelto di viaggiare un po' con me!","F2");
-const objects=["<< /Type /Catalog /Pages 2 0 R >>","<< /Type /Pages /Kids [3 0 R] /Count 1 >>","<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>","<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>","<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>","<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>","<< /Length "+ops.length+" >>\nstream\n"+ops+"endstream"];let pdf="%PDF-1.4\n",offsets=[0];objects.forEach((o,i)=>{offsets.push(pdf.length);pdf+=(i+1)+" 0 obj\n"+o+"\nendobj\n";});let start=pdf.length;pdf+="xref\n0 "+offsets.length+"\n0000000000 65535 f \n"+offsets.slice(1).map(n=>String(n).padStart(10,"0")+" 00000 n \n").join("")+"trailer\n<< /Size "+offsets.length+" /Root 1 0 R >>\nstartxref\n"+start+"\n%%EOF\n";return new Blob([pdf],{type:"application/pdf"});}
-$("download").onclick=()=>{if($("download").disabled)return;try{const url=URL.createObjectURL(makePdf());const a=el("a");a.href=url;a.download="Buono-regalo-avventura.pdf";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);$("error").textContent="";}catch(e){$("error").textContent="Non è stato possibile creare il PDF. Riprova.";}};
+const downloadButton=$("download");
+const downloadLabel=downloadButton.textContent;
+let generating=false;
+downloadButton.onclick=async()=>{if(downloadButton.disabled||generating)return;generating=true;downloadButton.disabled=true;const c=window.TravelVoucher.copy[language];downloadButton.textContent=c.busy;$("error").textContent="";try{const items=Array.from(selected,i=>window.TRAVEL_CATALOGUE[i]);const blob=await window.TravelVoucher.create(items,language,$("sender").value.trim(),$("message").value.trim());const url=URL.createObjectURL(blob);const a=el("a");a.href=url;a.download=c.filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);}catch(e){$("error").textContent=c.error;}finally{generating=false;downloadButton.textContent=downloadLabel;totals();}};
 </script>
 </body></html>
