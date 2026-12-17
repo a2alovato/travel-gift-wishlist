@@ -6,18 +6,120 @@
 // Aggiornare qui il programma e i soggiorni.
 const aggiornato = "17 dicembre 2026";
 const programma = [
-{"giorno":18,"casa":"","eventi":[{"ora":"18:00","titolo":"Arrivo a Venezia","trasporto":"Mamma mi viene a prendere in aeroporto"},{"ora":"Sera","titolo":"Pizza con mamma"}]},
-{"giorno":19,"casa":"papa","eventi":[]},
-{"giorno":20,"casa":"papa","eventi":[{"ora":"Pranzo","titolo":"Pranzo con AC","auto":"Necessaria · orario da definire"}]},
-{"giorno":21,"casa":"papa","eventi":[{"ora":"12:15","titolo":"Appuntamento passaporto · Commissariato di Bassano del Grappa","auto":"Serve la macchina oppure un passaggio · orario da definire"}]},
-{"giorno":22,"casa":"papa","eventi":[]},
-{"giorno":23,"casa":"papa","eventi":[]},
-{"giorno":24,"casa":"mamma","eventi":[]},
-{"giorno":25,"casa":"mamma","eventi":[{"ora":"Pranzo","titolo":"Pranzo con mamma"}]},
-{"giorno":26,"casa":"mamma","eventi":[{"ora":"Pranzo","titolo":"Pranzo di Natale con tutti"}]},
-{"giorno":27,"casa":"mamma","eventi":[]},
-{"giorno":28,"casa":"mamma","eventi":[{"ora":"","titolo":"Viaggio in macchina a Torino con Marco e Yle","trasporto":"Viaggio insieme"}]},
-{"giorno":29,"casa":"","eventi":[{"ora":"14:55–16:25","titolo":"Volo Torino–Barcellona","trasporto":"Trasferimento in aeroporto da organizzare"}]}
+  {
+    "giorno": 18,
+    "casa": "",
+    "eventi": [
+      {
+        "ora": "18:00",
+        "titolo": "Arrivo a Venezia",
+        "trasporto": "Mamma mi viene a prendere in aeroporto"
+      },
+      {
+        "ora": "Sera",
+        "titolo": "Pizza con mamma"
+      },
+      {
+        "ora": "Dopo cena",
+        "titolo": "Arrivo a casa di papà"
+      }
+    ]
+  },
+  {
+    "giorno": 19,
+    "casa": "papa",
+    "eventi": [
+      {
+        "ora": "Pomeriggio",
+        "titolo": "Breve salto nello studio di AC",
+        "auto": "Servirebbe la macchina"
+      }
+    ]
+  },
+  {
+    "giorno": 20,
+    "casa": "papa",
+    "eventi": [
+      {
+        "ora": "Pranzo",
+        "titolo": "Pranzo con AC",
+        "auto": "Necessaria · orario da definire"
+      }
+    ]
+  },
+  {
+    "giorno": 21,
+    "casa": "papa",
+    "eventi": [
+      {
+        "ora": "12:15",
+        "titolo": "Appuntamento passaporto · Commissariato di Bassano del Grappa",
+        "auto": "Serve la macchina oppure un passaggio"
+      }
+    ]
+  },
+  {
+    "giorno": 22,
+    "casa": "papa",
+    "eventi": []
+  },
+  {
+    "giorno": 23,
+    "casa": "papa",
+    "eventi": []
+  },
+  {
+    "giorno": 24,
+    "casa": "mamma",
+    "eventi": []
+  },
+  {
+    "giorno": 25,
+    "casa": "mamma",
+    "eventi": [
+      {
+        "ora": "Pranzo",
+        "titolo": "Pranzo con mamma"
+      }
+    ]
+  },
+  {
+    "giorno": 26,
+    "casa": "mamma",
+    "eventi": [
+      {
+        "ora": "Pranzo",
+        "titolo": "Pranzo di Natale con tutti"
+      }
+    ]
+  },
+  {
+    "giorno": 27,
+    "casa": "mamma",
+    "eventi": []
+  },
+  {
+    "giorno": 28,
+    "casa": "mamma",
+    "eventi": [
+      {
+        "ora": "",
+        "titolo": "Viaggio in macchina a Torino con Marco e Yle",
+        "trasporto": "Viaggio insieme"
+      }
+    ]
+  },
+  {
+    "giorno": 29,
+    "casa": "",
+    "eventi": [
+      {
+        "ora": "14:55–16:25",
+        "titolo": "Volo Torino–Barcellona",
+        "trasporto": "Trasferimento in aeroporto da organizzare"
+      }
+    ]
+  }
 ];
 const cal=document.querySelector('#calendar'), agenda=document.querySelector('#agenda');let filter='all',selected=null;
 const labels={papa:'Casa papà',mamma:'Casa mamma','':'Giorno di viaggio'};const days=['dom','lun','mar','mer','gio','ven','sab'];
